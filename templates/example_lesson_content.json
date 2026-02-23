@@ -1,0 +1,189 @@
+{
+  "lesson_id": "lesson_fractions_001",
+  "metadata": {
+    "topic": "Adding Fractions with the Same Denominator",
+    "subject": "Mathematics",
+    "year_group": "Year 4",
+    "term": "Spring",
+    "week": 3,
+    "curriculum_reference": "NC: Add and subtract fractions with the same denominator within one whole",
+    "scheme_of_work": "White Rose Maths",
+    "duration_minutes": 60,
+    "generated_at": "2026-02-23T10:00:00Z"
+  },
+  "learning_objectives": [
+    {
+      "objective": "Add fractions with the same denominator",
+      "success_criteria": [
+        "I can identify the denominator in a fraction",
+        "I can add the numerators when denominators are the same",
+        "I can write my answer as a fraction"
+      ]
+    }
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Fraction",
+      "definition": "A part of a whole, written with one number over another",
+      "example": "1/4 means one part out of four equal parts"
+    },
+    {
+      "term": "Numerator",
+      "definition": "The top number in a fraction - how many parts we have",
+      "example": "In 3/4, the numerator is 3"
+    },
+    {
+      "term": "Denominator",
+      "definition": "The bottom number in a fraction - how many equal parts in the whole",
+      "example": "In 3/4, the denominator is 4"
+    },
+    {
+      "term": "Equal parts",
+      "definition": "Parts that are exactly the same size",
+      "example": "A pizza cut into 4 equal slices"
+    }
+  ],
+  "lesson_structure": [
+    {
+      "section_id": "section_001",
+      "section_type": "title",
+      "title": "Adding Fractions with the Same Denominator",
+      "content": "Year 4 Mathematics - White Rose Maths Spring Week 3",
+      "timing_minutes": 2
+    },
+    {
+      "section_id": "section_002",
+      "section_type": "learning_objective",
+      "title": "Learning Objective",
+      "content": "Today we will learn to add fractions with the same denominator.",
+      "key_points": [
+        "I can identify the denominator in a fraction",
+        "I can add the numerators when denominators are the same",
+        "I can write my answer as a fraction"
+      ],
+      "timing_minutes": 3
+    },
+    {
+      "section_id": "section_003",
+      "section_type": "vocabulary",
+      "title": "Key Vocabulary",
+      "content": "Let's review the important words for today's lesson.",
+      "key_points": [
+        "Fraction - a part of a whole",
+        "Numerator - the top number (how many parts we have)",
+        "Denominator - the bottom number (total equal parts)"
+      ],
+      "timing_minutes": 5
+    },
+    {
+      "section_id": "section_004",
+      "section_type": "hook",
+      "title": "Pizza Problem",
+      "content": "Imagine you have a pizza cut into 8 equal slices. You eat 2 slices for lunch and 3 slices for dinner. How much pizza have you eaten altogether?",
+      "key_points": [
+        "Real-world connection to fractions",
+        "Visual representation helps understanding"
+      ],
+      "teacher_notes": "Use this to generate discussion. Ask students to draw the pizza.",
+      "timing_minutes": 5,
+      "images": [
+        {
+          "description": "Pizza divided into 8 equal slices, 5 slices shaded",
+          "prompt": "A cartoon pizza divided into 8 equal slices, 5 slices shaded in yellow, 3 slices unshaded, child-friendly illustration"
+        }
+      ]
+    },
+    {
+      "section_id": "section_005",
+      "section_type": "i_do",
+      "title": "I Do: Adding Fractions",
+      "content": "When we add fractions with the same denominator, we only add the numerators. The denominator stays the same because the size of the parts hasn't changed.",
+      "key_points": [
+        "Step 1: Check the denominators are the same",
+        "Step 2: Add the numerators together",
+        "Step 3: Keep the denominator the same",
+        "Step 4: Write your answer"
+      ],
+      "teacher_notes": "Model 2/8 + 3/8 = 5/8 using the pizza example. Draw fraction bars on the board.",
+      "timing_minutes": 10,
+      "diagrams": [
+        {
+          "type": "fraction_bar",
+          "data": {
+            "denominator": 8,
+            "highlighted": [0, 1, 2, 3, 4],
+            "total_shaded": 5
+          },
+          "description": "Fraction bar showing 5/8"
+        }
+      ]
+    },
+    {
+      "section_id": "section_006",
+      "section_type": "we_do",
+      "title": "We Do: Let's Try Together",
+      "content": "Now let's practice together. Work with your partner to solve these problems.",
+      "key_points": [
+        "1/5 + 2/5 = ?",
+        "3/10 + 4/10 = ?",
+        "2/6 + 1/6 = ?"
+      ],
+      "teacher_notes": "Walk around the room. Use mini whiteboards for quick assessment.",
+      "timing_minutes": 10
+    },
+    {
+      "section_id": "section_007",
+      "section_type": "you_do",
+      "title": "You Do: Independent Practice",
+      "content": "Now it's your turn! Complete these problems on your own.",
+      "key_points": [
+        "Use the steps we learned",
+        "Draw fraction bars if it helps",
+        "Check: denominator stays the same"
+      ],
+      "teacher_notes": "Differentiated worksheets available. Support lower ability with concrete resources.",
+      "timing_minutes": 15
+    },
+    {
+      "section_id": "section_008",
+      "section_type": "plenary",
+      "title": "What Have We Learned?",
+      "content": "Let's review what we've learned about adding fractions.",
+      "key_points": [
+        "When adding fractions with the same denominator...",
+        "We add the numerators",
+        "The denominator stays the same"
+      ],
+      "timing_minutes": 5
+    }
+  ],
+  "differentiation": {
+    "working_towards": [
+      "Use fraction bars and concrete manipulatives",
+      "Focus on unit fractions (1/4 + 1/4)",
+      "Provide number sentence frames: __/__ + __/__ = __/__"
+    ],
+    "expected": [
+      "Add fractions with denominators up to 10",
+      "Explain reasoning using mathematical vocabulary",
+      "Connect to real-world contexts"
+    ],
+    "greater_depth": [
+      "Add three or more fractions with same denominator",
+      "Simplify answers where possible",
+      "Create word problems for a partner to solve"
+    ]
+  },
+  "resources": [
+    {
+      "type": "worksheet",
+      "title": "Adding Fractions Practice Sheet",
+      "description": "Differentiated worksheet with 3 levels"
+    },
+    {
+      "type": "diagram",
+      "title": "Fraction Bar Templates",
+      "description": "Printable fraction bars for concrete support"
+    }
+  ]
+}

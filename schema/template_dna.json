@@ -1,0 +1,84 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "SlideForge Template DNA",
+    "description": "Complete template specification extracted from a teacher's .pptx file. This is the blueprint that Agent 3 clones and populates.",
+    "type": "object",
+    "properties": {
+        "template_id": {
+            "type": "string",
+            "description": "Unique identifier for this template"
+        },
+        "template_name": {
+            "type": "string",
+            "description": "Human-readable template name"
+        },
+        "source_file": {
+            "type": "string",
+            "description": "Original .pptx filename"
+        },
+        "extracted_at": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "dimensions": {
+            "type": "object",
+            "properties": {
+                "width": {"type": "integer", "default": 1920},
+                "height": {"type": "integer", "default": 1080},
+                "aspect_ratio": {"type": "string", "default": "16:9"}
+            },
+            "required": ["width", "height"]
+        },
+        "colour_palette": {
+            "type": "object",
+            "description": "Extracted colour scheme from the template",
+            "properties": {
+                "primary": {"type": "string"},
+                "secondary": {"type": "string"},
+                "accent": {"type": "string"},
+                "background": {"type": "string"},
+                "text_dark": {"type": "string"},
+                "text_light": {"type": "string"}
+            }
+        },
+        "typography": {
+            "type": "object",
+            "description": "Font specifications from the template",
+            "properties": {
+                "heading_font": {"type": "string"},
+                "body_font": {"type": "string"},
+                "heading_sizes": {
+                    "type": "object",
+                    "properties": {
+                        "h1": {"type": "number"},
+                        "h2": {"type": "number"},
+                        "h3": {"type": "number"}
+                    }
+                },
+                "body_size": {"type": "number"}
+            }
+        },
+        "layouts": {
+            "type": "array",
+            "description": "Available slide layouts in this template",
+            "items": {
+                "$ref": "slide_spec.json"
+            }
+        },
+        "master_elements": {
+            "type": "array",
+            "description": "Elements that appear on all slides (logo, footer, etc.)",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "string"},
+                    "type": {"type": "string"},
+                    "position": {"type": "object"},
+                    "style": {"type": "object"},
+                    "content": {}
+                }
+            }
+        }
+    },
+    "required": ["template_id", "template_name", "dimensions", "layouts"]
+}

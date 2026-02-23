@@ -1,0 +1,281 @@
+{
+  "template_id": "primary_maths_default",
+  "template_name": "Primary Maths Default Template",
+  "source_file": "default_template.pptx",
+  "extracted_at": "2026-02-23T00:00:00Z",
+  "dimensions": {
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9"
+  },
+  "colour_palette": {
+    "primary": "#1A2B5C",
+    "secondary": "#4A5D8C",
+    "accent": "#E67E22",
+    "background": "#FFFFFF",
+    "text_dark": "#333333",
+    "text_light": "#FFFFFF"
+  },
+  "typography": {
+    "heading_font": "Calibri",
+    "body_font": "Calibri",
+    "heading_sizes": {
+      "h1": 72,
+      "h2": 48,
+      "h3": 36
+    },
+    "body_size": 28
+  },
+  "layouts": [
+    {
+      "slide_id": "layout_001_title",
+      "slide_type": "title",
+      "layout_name": "Title Slide",
+      "layout": {
+        "width": 1920,
+        "height": 1080,
+        "background": {
+          "type": "solid",
+          "colour": "#1A2B5C"
+        }
+      },
+      "elements": [
+        {
+          "id": "el_title",
+          "type": "text_box",
+          "content": "{{TITLE}}",
+          "placeholder_type": "CENTER_TITLE",
+          "position": {
+            "x": 100,
+            "y": 380,
+            "width": 1720,
+            "height": 150
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 72,
+            "font_weight": "bold",
+            "font_colour": "#FFFFFF",
+            "text_align": "centre"
+          }
+        },
+        {
+          "id": "el_subtitle",
+          "type": "text_box",
+          "content": "{{SUBTITLE}}",
+          "placeholder_type": "SUBTITLE",
+          "position": {
+            "x": 100,
+            "y": 560,
+            "width": 1720,
+            "height": 80
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 36,
+            "font_colour": "#CCCCCC",
+            "text_align": "centre"
+          }
+        }
+      ]
+    },
+    {
+      "slide_id": "layout_002_content",
+      "slide_type": "content",
+      "layout_name": "Title and Content",
+      "layout": {
+        "width": 1920,
+        "height": 1080,
+        "background": {
+          "type": "solid",
+          "colour": "#FFFFFF"
+        }
+      },
+      "elements": [
+        {
+          "id": "el_title",
+          "type": "text_box",
+          "content": "{{TITLE}}",
+          "placeholder_type": "TITLE",
+          "position": {
+            "x": 80,
+            "y": 60,
+            "width": 1760,
+            "height": 100
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 48,
+            "font_weight": "bold",
+            "font_colour": "#1A2B5C",
+            "text_align": "left"
+          }
+        },
+        {
+          "id": "el_body",
+          "type": "text_box",
+          "content": "{{BODY}}",
+          "placeholder_type": "BODY",
+          "position": {
+            "x": 80,
+            "y": 180,
+            "width": 1200,
+            "height": 800
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 28,
+            "font_colour": "#333333",
+            "text_align": "left",
+            "line_height": 1.5
+          }
+        }
+      ]
+    },
+    {
+      "slide_id": "layout_003_two_column",
+      "slide_type": "two_column",
+      "layout_name": "Two Content",
+      "layout": {
+        "width": 1920,
+        "height": 1080,
+        "background": {
+          "type": "solid",
+          "colour": "#FFFFFF"
+        }
+      },
+      "elements": [
+        {
+          "id": "el_title",
+          "type": "text_box",
+          "content": "{{TITLE}}",
+          "placeholder_type": "TITLE",
+          "position": {
+            "x": 80,
+            "y": 60,
+            "width": 1760,
+            "height": 100
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 48,
+            "font_weight": "bold",
+            "font_colour": "#1A2B5C",
+            "text_align": "left"
+          }
+        },
+        {
+          "id": "el_left",
+          "type": "text_box",
+          "content": "{{BODY}}",
+          "position": {
+            "x": 80,
+            "y": 180,
+            "width": 850,
+            "height": 800
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 24,
+            "font_colour": "#333333",
+            "text_align": "left"
+          }
+        },
+        {
+          "id": "el_right",
+          "type": "text_box",
+          "content": "{{CONTENT}}",
+          "position": {
+            "x": 990,
+            "y": 180,
+            "width": 850,
+            "height": 800
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 24,
+            "font_colour": "#333333",
+            "text_align": "left"
+          }
+        }
+      ]
+    },
+    {
+      "slide_id": "layout_004_image_content",
+      "slide_type": "image_primary",
+      "layout_name": "Content with Image",
+      "layout": {
+        "width": 1920,
+        "height": 1080,
+        "background": {
+          "type": "solid",
+          "colour": "#FFFFFF"
+        }
+      },
+      "elements": [
+        {
+          "id": "el_title",
+          "type": "text_box",
+          "content": "{{TITLE}}",
+          "position": {
+            "x": 80,
+            "y": 60,
+            "width": 1760,
+            "height": 100
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 48,
+            "font_weight": "bold",
+            "font_colour": "#1A2B5C",
+            "text_align": "left"
+          }
+        },
+        {
+          "id": "el_body",
+          "type": "text_box",
+          "content": "{{BODY}}",
+          "position": {
+            "x": 80,
+            "y": 180,
+            "width": 900,
+            "height": 800
+          },
+          "style": {
+            "font_family": "Calibri",
+            "font_size": 28,
+            "font_colour": "#333333",
+            "text_align": "left"
+          }
+        },
+        {
+          "id": "el_image",
+          "type": "image",
+          "content": "{{IMAGE}}",
+          "position": {
+            "x": 1020,
+            "y": 200,
+            "width": 820,
+            "height": 700
+          },
+          "style": {
+            "border_radius": 8
+          }
+        }
+      ]
+    }
+  ],
+  "master_elements": [
+    {
+      "id": "school_logo",
+      "type": "image",
+      "position": {
+        "x": 1720,
+        "y": 20,
+        "width": 160,
+        "height": 80
+      },
+      "content": "{{SCHOOL_LOGO}}"
+    }
+  ]
+}
